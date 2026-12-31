@@ -37,7 +37,7 @@ This repository provides the open-source **structural Verilog-2001 RTL and testb
 │   └── generate_figures_v2.py
 ├── results_v2/                      # Verified raw outputs (eda_results.json, experiments_v2.json, spice_*.json, app_vis_arrays.npz)
 ├── figures_v2/                      # Generated 300-DPI PNG and vector PDF figures (fig1–fig6)
-└── [legacy v1 files kept at root: dpbc_compressors.v, run_experiments_and_figures.py, results_summary.json, figures/]
+└── legacy_v1/                       # Archived v1 files (dpbc_compressors.v, run_experiments_and_figures.py, results_summary.json, figures/)
 ```
 
 > Third-party open PDK files (`NangateOpenCellLibrary_typical.lib`, `NangateOpenCellLibrary.cdl`, ASU PTM `45nm_LP.pm`), EDA tool binaries, and MNIST dataset downloads are intentionally excluded from this repository.
