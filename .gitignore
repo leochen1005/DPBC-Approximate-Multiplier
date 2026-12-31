@@ -1,0 +1,17 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Local EDA tools, PDKs, and large datasets (not redistributed)
+eda/tools/
+eda/pdk/
+data/
+*.7z
+*.tgz
+*.dat
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+*.swp

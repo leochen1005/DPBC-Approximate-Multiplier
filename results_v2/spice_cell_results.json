@@ -1,0 +1,54 @@
+{
+  "exact_42": {
+    "p_total_plus_fo4_uW": 16.7347,
+    "e_per_cycle_fJ": 16.7347
+  },
+  "momeni_d2": {
+    "p_total_plus_fo4_uW": 17.1366,
+    "e_per_cycle_fJ": 17.1366
+  },
+  "vk17": {
+    "p_total_plus_fo4_uW": 14.2242,
+    "e_per_cycle_fJ": 14.2242
+  },
+  "esposito_4g": {
+    "p_total_plus_fo4_uW": 9.4014,
+    "e_per_cycle_fJ": 9.4014
+  },
+  "park_nc": {
+    "p_total_plus_fo4_uW": 7.4663,
+    "e_per_cycle_fJ": 7.4663
+  },
+  "minac37": {
+    "p_total_plus_fo4_uW": 11.0192,
+    "e_per_cycle_fJ": 11.0192
+  },
+  "minac10": {
+    "p_total_plus_fo4_uW": 13.6331,
+    "e_per_cycle_fJ": 13.6331
+  },
+  "minac1": {
+    "p_total_plus_fo4_uW": 12.4654,
+    "e_per_cycle_fJ": 12.4654
+  },
+  "dpac_nh": {
+    "p_total_plus_fo4_uW": 11.8892,
+    "e_per_cycle_fJ": 11.8892
+  },
+  "dpac_ph_30t": {
+    "p_total_plus_fo4_uW": 13.1642,
+    "e_per_cycle_fJ": 13.1642
+  },
+  "dpac_ph": {
+    "p_total_plus_fo4_uW": 14.3017,
+    "e_per_cycle_fJ": 14.3017
+  },
+  "dpac_pa": {
+    "p_total_plus_fo4_uW": 14.2519,
+    "e_per_cycle_fJ": 14.2519
+  },
+  "dpac_na": {
+    "p_total_plus_fo4_uW": 14.9123,
+    "e_per_cycle_fJ": 14.9123
+  }
+}

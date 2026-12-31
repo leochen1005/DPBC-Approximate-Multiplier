@@ -1,0 +1,4383 @@
+{
+  "pdk": "Nangate 45nm Open Cell Library (typical, 1.1 V, 25 C)",
+  "clock_GHz": 1.0,
+  "fo4_load_fF": 6.8009,
+  "iverilog_verified_count": 22,
+  "iverilog_verified_modules": [
+    "m8_u_exact_dadda",
+    "m8_u_momeni_d2",
+    "m8_u_vk17",
+    "m8_u_esposito_4g",
+    "m8_u_park_nc",
+    "m8_u_minac_10",
+    "m8_u_sadeghi24",
+    "m8_u_dpbc_h",
+    "m8_u_dpbc_m",
+    "m8_u_dpbc_ha",
+    "m8_u_dpbc_a",
+    "m8_s_exact_dadda",
+    "m8_s_momeni_d2",
+    "m8_s_vk17",
+    "m8_s_esposito_4g",
+    "m8_s_park_nc",
+    "m8_s_minac_10",
+    "m8_s_sadeghi24",
+    "m8_s_dpbc_h",
+    "m8_s_dpbc_m",
+    "m8_s_dpbc_ha",
+    "m8_s_dpbc_a"
+  ],
+  "yosys_area_cross_check_um2": {
+    "Exact-Dadda": 300.048,
+    "VK17": 297.122,
+    "MinAC-10": 262.01,
+    "DPBC-H": 263.606,
+    "DPBC-M": 253.764,
+    "DPBC-HA": 268.128,
+    "DPBC-A": 273.182
+  },
+  "cells": {
+    "exact_42": {
+      "label": "Exact 4-2 [2]",
+      "tr": 56,
+      "area_um2": 8.512,
+      "delay_ps": 254.39,
+      "p_sw_uW": 5.5055,
+      "p_int_uW": 5.6159,
+      "p_leak_nW": 151.52,
+      "p_tot_uW": 11.2729,
+      "pdp_fJ": 2.8678,
+      "cell_count": 2
+    },
+    "momeni_d2": {
+      "label": "Momeni-D2 [4]",
+      "tr": 40,
+      "area_um2": 7.448,
+      "delay_ps": 104.95,
+      "p_sw_uW": 3.3599,
+      "p_int_uW": 6.5272,
+      "p_leak_nW": 166.03,
+      "p_tot_uW": 10.0531,
+      "pdp_fJ": 1.0551,
+      "cell_count": 6
+    },
+    "yang1": {
+      "label": "Yang1 [12]",
+      "tr": 54,
+      "area_um2": 12.236,
+      "delay_ps": 182.08,
+      "p_sw_uW": 6.3269,
+      "p_int_uW": 8.2226,
+      "p_leak_nW": 276.84,
+      "p_tot_uW": 14.8264,
+      "pdp_fJ": 2.6996,
+      "cell_count": 10
+    },
+    "vk17": {
+      "label": "VK17 [5]",
+      "tr": 48,
+      "area_um2": 8.778,
+      "delay_ps": 158.71,
+      "p_sw_uW": 3.6526,
+      "p_int_uW": 5.2201,
+      "p_leak_nW": 194.64,
+      "p_tot_uW": 9.0673,
+      "pdp_fJ": 1.4391,
+      "cell_count": 7
+    },
+    "esposito_4g": {
+      "label": "Esposito-4G [7]",
+      "tr": 16,
+      "area_um2": 3.192,
+      "delay_ps": 100.8,
+      "p_sw_uW": 5.0149,
+      "p_int_uW": 2.3718,
+      "p_leak_nW": 80.99,
+      "p_tot_uW": 7.4677,
+      "pdp_fJ": 0.7527,
+      "cell_count": 4
+    },
+    "sabetzadeh19": {
+      "label": "Sabetzadeh19",
+      "tr": 12,
+      "area_um2": 4.788,
+      "delay_ps": 99.98,
+      "p_sw_uW": 2.0099,
+      "p_int_uW": 2.2412,
+      "p_leak_nW": 96.9,
+      "p_tot_uW": 4.348,
+      "pdp_fJ": 0.4347,
+      "cell_count": 6
+    },
+    "park_nc": {
+      "label": "Park-NC (TCAS-I'21)",
+      "tr": 20,
+      "area_um2": 3.458,
+      "delay_ps": 134.58,
+      "p_sw_uW": 2.8788,
+      "p_int_uW": 2.0241,
+      "p_leak_nW": 73.7,
+      "p_tot_uW": 4.9766,
+      "pdp_fJ": 0.6697,
+      "cell_count": 3
+    },
+    "park_pc": {
+      "label": "Park-PC (TCAS-I'21)",
+      "tr": 26,
+      "area_um2": 7.182,
+      "delay_ps": 134.58,
+      "p_sw_uW": 4.1512,
+      "p_int_uW": 4.1009,
+      "p_leak_nW": 159.17,
+      "p_tot_uW": 8.4112,
+      "pdp_fJ": 1.132,
+      "cell_count": 7
+    },
+    "minac37": {
+      "label": "MinAC-37 (ISCAS'22)",
+      "tr": 18,
+      "area_um2": 3.458,
+      "delay_ps": 189.81,
+      "p_sw_uW": 5.6406,
+      "p_int_uW": 2.8003,
+      "p_leak_nW": 91.46,
+      "p_tot_uW": 8.5324,
+      "pdp_fJ": 1.6196,
+      "cell_count": 4
+    },
+    "minac10": {
+      "label": "MinAC-10 (ISCAS'22)",
+      "tr": 32,
+      "area_um2": 5.586,
+      "delay_ps": 265.95,
+      "p_sw_uW": 6.5743,
+      "p_int_uW": 3.8979,
+      "p_leak_nW": 131.66,
+      "p_tot_uW": 10.6038,
+      "pdp_fJ": 2.8201,
+      "cell_count": 5
+    },
+    "minac1": {
+      "label": "MinAC-1 (ISCAS'22)",
+      "tr": 36,
+      "area_um2": 6.118,
+      "delay_ps": 168.67,
+      "p_sw_uW": 5.4917,
+      "p_int_uW": 3.75,
+      "p_leak_nW": 150.66,
+      "p_tot_uW": 9.3924,
+      "pdp_fJ": 1.5842,
+      "cell_count": 5
+    },
+    "sadeghi24": {
+      "label": "Sadeghi24 (TCAS-II'24)",
+      "tr": 8,
+      "area_um2": 2.66,
+      "delay_ps": 49.62,
+      "p_sw_uW": 2.2164,
+      "p_int_uW": 1.1453,
+      "p_leak_nW": 49.14,
+      "p_tot_uW": 3.4109,
+      "pdp_fJ": 0.1692,
+      "cell_count": 4
+    },
+    "dpac_nh": {
+      "label": "DPAC-NH (Prop.)",
+      "tr": 28,
+      "area_um2": 5.054,
+      "delay_ps": 191.16,
+      "p_sw_uW": 5.8297,
+      "p_int_uW": 3.2913,
+      "p_leak_nW": 128.82,
+      "p_tot_uW": 9.2499,
+      "pdp_fJ": 1.7682,
+      "cell_count": 5
+    },
+    "dpac_ph_30t": {
+      "label": "DPAC-PH-30T (Naive)",
+      "tr": 30,
+      "area_um2": 5.32,
+      "delay_ps": 195.1,
+      "p_sw_uW": 6.4049,
+      "p_int_uW": 3.6318,
+      "p_leak_nW": 130.24,
+      "p_tot_uW": 10.167,
+      "pdp_fJ": 1.9836,
+      "cell_count": 5
+    },
+    "dpac_ph": {
+      "label": "DPAC-PH (Prop.)",
+      "tr": 34,
+      "area_um2": 6.118,
+      "delay_ps": 155.01,
+      "p_sw_uW": 7.3335,
+      "p_int_uW": 4.0779,
+      "p_leak_nW": 151.44,
+      "p_tot_uW": 11.5629,
+      "pdp_fJ": 1.7923,
+      "cell_count": 6
+    },
+    "dpac_pa": {
+      "label": "DPAC-PA (Prop.)",
+      "tr": 36,
+      "area_um2": 6.384,
+      "delay_ps": 214.74,
+      "p_sw_uW": 7.3959,
+      "p_int_uW": 4.2029,
+      "p_leak_nW": 152.86,
+      "p_tot_uW": 11.7517,
+      "pdp_fJ": 2.5236,
+      "cell_count": 6
+    },
+    "dpac_na": {
+      "label": "DPAC-NA (Prop.)",
+      "tr": 40,
+      "area_um2": 7.182,
+      "delay_ps": 167.9,
+      "p_sw_uW": 7.3915,
+      "p_int_uW": 4.9892,
+      "p_leak_nW": 179.3,
+      "p_tot_uW": 12.56,
+      "pdp_fJ": 2.1088,
+      "cell_count": 7
+    }
+  },
+  "mult8x8": {
+    "unsigned": {
+      "Exact-Dadda": {
+        "area_um2": 300.05,
+        "delay_ns": 1.3021,
+        "p_sw_uW": 151.81,
+        "p_int_uW": 213.52,
+        "p_leak_uW": 5.7888,
+        "p_tot_uW": 371.11,
+        "pdp_fJ": 483.24,
+        "pdap": 144996.6,
+        "cell_count": 120,
+        "ana_bias": 0.0,
+        "slot_cells": {},
+        "slot_perms": {}
+      },
+      "Momeni-D2": {
+        "area_um2": 282.49,
+        "delay_ns": 1.1066,
+        "p_sw_uW": 139.48,
+        "p_int_uW": 218.67,
+        "p_leak_uW": 5.8581,
+        "p_tot_uW": 364.0,
+        "pdp_fJ": 402.79,
+        "pdap": 113786.0,
+        "cell_count": 163,
+        "ana_bias": 18.2969,
+        "slot_cells": {
+          "S1_C5_0": "momeni_d2",
+          "S1_C6_0": "momeni_d2",
+          "S1_C7_0": "momeni_d2",
+          "S1_C7_1": "momeni_d2",
+          "S1_C8_0": "momeni_d2",
+          "S2_C3": "momeni_d2",
+          "S2_C4": "momeni_d2",
+          "S2_C5": "momeni_d2",
+          "S2_C6": "momeni_d2",
+          "S2_C7": "momeni_d2",
+          "S2_C8": "momeni_d2"
+        },
+        "slot_perms": {
+          "S1_C5_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C6_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_1": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C8_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C3": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C4": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C5": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C6": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C7": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C8": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "VK17": {
+        "area_um2": 297.12,
+        "delay_ns": 1.1064,
+        "p_sw_uW": 139.26,
+        "p_int_uW": 207.75,
+        "p_leak_uW": 6.1727,
+        "p_tot_uW": 353.18,
+        "pdp_fJ": 390.76,
+        "pdap": 116104.2,
+        "cell_count": 174,
+        "ana_bias": -154.2695,
+        "slot_cells": {
+          "S1_C5_0": "vk17",
+          "S1_C6_0": "vk17",
+          "S1_C7_0": "vk17",
+          "S1_C7_1": "vk17",
+          "S1_C8_0": "vk17",
+          "S2_C3": "vk17",
+          "S2_C4": "vk17",
+          "S2_C5": "vk17",
+          "S2_C6": "vk17",
+          "S2_C7": "vk17",
+          "S2_C8": "vk17"
+        },
+        "slot_perms": {
+          "S1_C5_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C6_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_1": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C8_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C3": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C4": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C5": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C6": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C7": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C8": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "Esposito-4G": {
+        "area_um2": 235.68,
+        "delay_ns": 1.1066,
+        "p_sw_uW": 135.06,
+        "p_int_uW": 174.97,
+        "p_leak_uW": 4.9226,
+        "p_tot_uW": 314.95,
+        "pdp_fJ": 348.51,
+        "pdap": 82136.3,
+        "cell_count": 141,
+        "ana_bias": 17.5859,
+        "slot_cells": {
+          "S1_C5_0": "esposito_4g",
+          "S1_C6_0": "esposito_4g",
+          "S1_C7_0": "esposito_4g",
+          "S1_C7_1": "esposito_4g",
+          "S1_C8_0": "esposito_4g",
+          "S2_C3": "esposito_4g",
+          "S2_C4": "esposito_4g",
+          "S2_C5": "esposito_4g",
+          "S2_C6": "esposito_4g",
+          "S2_C7": "esposito_4g",
+          "S2_C8": "esposito_4g"
+        },
+        "slot_perms": {
+          "S1_C5_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C6_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_1": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C8_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C3": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C4": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C5": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C6": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C7": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C8": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "Yang1": {
+        "area_um2": 335.16,
+        "delay_ns": 1.1521,
+        "p_sw_uW": 165.97,
+        "p_int_uW": 244.44,
+        "p_leak_uW": 7.077,
+        "p_tot_uW": 417.48,
+        "pdp_fJ": 481.0,
+        "pdap": 161213.3,
+        "cell_count": 207,
+        "ana_bias": -8.8047,
+        "slot_cells": {
+          "S1_C5_0": "yang1",
+          "S1_C6_0": "yang1",
+          "S1_C7_0": "yang1",
+          "S1_C7_1": "yang1",
+          "S1_C8_0": "yang1",
+          "S2_C3": "yang1",
+          "S2_C4": "yang1",
+          "S2_C5": "yang1",
+          "S2_C6": "yang1",
+          "S2_C7": "yang1",
+          "S2_C8": "yang1"
+        },
+        "slot_perms": {
+          "S1_C5_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C6_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_1": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C8_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C3": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C4": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C5": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C6": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C7": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C8": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "Sabetzadeh19": {
+        "area_um2": 253.23,
+        "delay_ns": 1.1066,
+        "p_sw_uW": 123.19,
+        "p_int_uW": 169.93,
+        "p_leak_uW": 5.0976,
+        "p_tot_uW": 298.22,
+        "pdp_fJ": 330.0,
+        "pdap": 83566.2,
+        "cell_count": 163,
+        "ana_bias": 333.0,
+        "slot_cells": {
+          "S1_C5_0": "sabetzadeh19",
+          "S1_C6_0": "sabetzadeh19",
+          "S1_C7_0": "sabetzadeh19",
+          "S1_C7_1": "sabetzadeh19",
+          "S1_C8_0": "sabetzadeh19",
+          "S2_C3": "sabetzadeh19",
+          "S2_C4": "sabetzadeh19",
+          "S2_C5": "sabetzadeh19",
+          "S2_C6": "sabetzadeh19",
+          "S2_C7": "sabetzadeh19",
+          "S2_C8": "sabetzadeh19"
+        },
+        "slot_perms": {
+          "S1_C5_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C6_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_1": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C8_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C3": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C4": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C5": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C6": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C7": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C8": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "Park-NC": {
+        "area_um2": 238.6,
+        "delay_ns": 1.1066,
+        "p_sw_uW": 124.26,
+        "p_int_uW": 171.9,
+        "p_leak_uW": 4.8424,
+        "p_tot_uW": 301.01,
+        "pdp_fJ": 333.09,
+        "pdap": 79474.8,
+        "cell_count": 130,
+        "ana_bias": -5.1543,
+        "slot_cells": {
+          "S1_C5_0": "park_nc",
+          "S1_C6_0": "park_nc",
+          "S1_C7_0": "park_nc",
+          "S1_C7_1": "park_nc",
+          "S1_C8_0": "park_nc",
+          "S2_C3": "park_nc",
+          "S2_C4": "park_nc",
+          "S2_C5": "park_nc",
+          "S2_C6": "park_nc",
+          "S2_C7": "park_nc",
+          "S2_C8": "park_nc"
+        },
+        "slot_perms": {
+          "S1_C5_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C6_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_1": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C8_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C3": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C4": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C5": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C6": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C7": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C8": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "Park-PC": {
+        "area_um2": 279.57,
+        "delay_ns": 1.1066,
+        "p_sw_uW": 139.39,
+        "p_int_uW": 196.68,
+        "p_leak_uW": 5.7825,
+        "p_tot_uW": 341.85,
+        "pdp_fJ": 378.28,
+        "pdap": 105755.5,
+        "cell_count": 174,
+        "ana_bias": 136.9414,
+        "slot_cells": {
+          "S1_C5_0": "park_pc",
+          "S1_C6_0": "park_pc",
+          "S1_C7_0": "park_pc",
+          "S1_C7_1": "park_pc",
+          "S1_C8_0": "park_pc",
+          "S2_C3": "park_pc",
+          "S2_C4": "park_pc",
+          "S2_C5": "park_pc",
+          "S2_C6": "park_pc",
+          "S2_C7": "park_pc",
+          "S2_C8": "park_pc"
+        },
+        "slot_perms": {
+          "S1_C5_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C6_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_1": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C8_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C3": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C4": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C5": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C6": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C7": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C8": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "Park-Dual-PP": {
+        "area_um2": 242.33,
+        "delay_ns": 1.1066,
+        "p_sw_uW": 125.39,
+        "p_int_uW": 173.86,
+        "p_leak_uW": 4.9279,
+        "p_tot_uW": 304.17,
+        "pdp_fJ": 336.59,
+        "pdap": 81564.5,
+        "cell_count": 134,
+        "ana_bias": 0.4336,
+        "slot_cells": {
+          "S1_C5_0": "park_nc",
+          "S1_C6_0": "park_nc",
+          "S1_C7_0": "park_nc",
+          "S1_C7_1": "park_pc",
+          "S1_C8_0": "park_nc",
+          "S2_C3": "park_nc",
+          "S2_C4": "park_nc",
+          "S2_C5": "park_nc",
+          "S2_C6": "park_nc",
+          "S2_C7": "park_nc",
+          "S2_C8": "park_nc"
+        },
+        "slot_perms": {
+          "S1_C5_0": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "S1_C6_0": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "S1_C7_0": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "S1_C7_1": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C8_0": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "S2_C3": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C4": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C5": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C6": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C7": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C8": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "MinAC-37": {
+        "area_um2": 238.6,
+        "delay_ns": 1.1066,
+        "p_sw_uW": 141.67,
+        "p_int_uW": 178.15,
+        "p_leak_uW": 5.0377,
+        "p_tot_uW": 324.86,
+        "pdp_fJ": 359.48,
+        "pdap": 85772.3,
+        "cell_count": 141,
+        "ana_bias": -161.1016,
+        "slot_cells": {
+          "S1_C5_0": "minac37",
+          "S1_C6_0": "minac37",
+          "S1_C7_0": "minac37",
+          "S1_C7_1": "minac37",
+          "S1_C8_0": "minac37",
+          "S2_C3": "minac37",
+          "S2_C4": "minac37",
+          "S2_C5": "minac37",
+          "S2_C6": "minac37",
+          "S2_C7": "minac37",
+          "S2_C8": "minac37"
+        },
+        "slot_perms": {
+          "S1_C5_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C6_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_1": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C8_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C3": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C4": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C5": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C6": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C7": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C8": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "MinAC-1": {
+        "area_um2": 267.86,
+        "delay_ns": 1.1186,
+        "p_sw_uW": 174.18,
+        "p_int_uW": 194.53,
+        "p_leak_uW": 5.689,
+        "p_tot_uW": 374.4,
+        "pdp_fJ": 418.81,
+        "pdap": 112183.9,
+        "cell_count": 152,
+        "ana_bias": -8.8047,
+        "slot_cells": {
+          "S1_C5_0": "minac1",
+          "S1_C6_0": "minac1",
+          "S1_C7_0": "minac1",
+          "S1_C7_1": "minac1",
+          "S1_C8_0": "minac1",
+          "S2_C3": "minac1",
+          "S2_C4": "minac1",
+          "S2_C5": "minac1",
+          "S2_C6": "minac1",
+          "S2_C7": "minac1",
+          "S2_C8": "minac1"
+        },
+        "slot_perms": {
+          "S1_C5_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C6_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_1": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C8_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C3": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C4": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C5": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C6": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C7": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C8": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "MinAC-10": {
+        "area_um2": 262.01,
+        "delay_ns": 1.264,
+        "p_sw_uW": 169.92,
+        "p_int_uW": 196.61,
+        "p_leak_uW": 5.48,
+        "p_tot_uW": 372.01,
+        "pdp_fJ": 470.24,
+        "pdap": 123206.7,
+        "cell_count": 152,
+        "ana_bias": 21.0391,
+        "slot_cells": {
+          "S1_C5_0": "minac10",
+          "S1_C6_0": "minac10",
+          "S1_C7_0": "minac10",
+          "S1_C7_1": "minac10",
+          "S1_C8_0": "minac10",
+          "S2_C3": "minac10",
+          "S2_C4": "minac10",
+          "S2_C5": "minac10",
+          "S2_C6": "minac10",
+          "S2_C7": "minac10",
+          "S2_C8": "minac10"
+        },
+        "slot_perms": {
+          "S1_C5_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C6_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_1": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C8_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C3": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C4": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C5": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C6": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C7": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C8": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "MinAC-10-OptPin": {
+        "area_um2": 262.01,
+        "delay_ns": 1.2658,
+        "p_sw_uW": 170.08,
+        "p_int_uW": 196.69,
+        "p_leak_uW": 5.48,
+        "p_tot_uW": 372.26,
+        "pdp_fJ": 471.19,
+        "pdap": 123456.5,
+        "cell_count": 152,
+        "ana_bias": 16.6016,
+        "slot_cells": {
+          "S1_C5_0": "minac10",
+          "S1_C6_0": "minac10",
+          "S1_C7_0": "minac10",
+          "S1_C7_1": "minac10",
+          "S1_C8_0": "minac10",
+          "S2_C3": "minac10",
+          "S2_C4": "minac10",
+          "S2_C5": "minac10",
+          "S2_C6": "minac10",
+          "S2_C7": "minac10",
+          "S2_C8": "minac10"
+        },
+        "slot_perms": {
+          "S1_C5_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C6_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_1": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C8_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C3": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C4": [
+            1,
+            2,
+            0,
+            3
+          ],
+          "S2_C5": [
+            0,
+            2,
+            1,
+            3
+          ],
+          "S2_C6": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "S2_C7": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C8": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "Sadeghi24": {
+        "area_um2": 229.82,
+        "delay_ns": 1.1066,
+        "p_sw_uW": 119.56,
+        "p_int_uW": 154.68,
+        "p_leak_uW": 4.5723,
+        "p_tot_uW": 278.81,
+        "pdp_fJ": 308.52,
+        "pdap": 70904.6,
+        "cell_count": 141,
+        "ana_bias": 397.125,
+        "slot_cells": {
+          "S1_C5_0": "sadeghi24",
+          "S1_C6_0": "sadeghi24",
+          "S1_C7_0": "sadeghi24",
+          "S1_C7_1": "sadeghi24",
+          "S1_C8_0": "sadeghi24",
+          "S2_C3": "sadeghi24",
+          "S2_C4": "sadeghi24",
+          "S2_C5": "sadeghi24",
+          "S2_C6": "sadeghi24",
+          "S2_C7": "sadeghi24",
+          "S2_C8": "sadeghi24"
+        },
+        "slot_perms": {
+          "S1_C5_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C6_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_1": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C8_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C3": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C4": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C5": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C6": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C7": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C8": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "All-DPAC-NH": {
+        "area_um2": 256.16,
+        "delay_ns": 1.1185,
+        "p_sw_uW": 161.09,
+        "p_int_uW": 187.58,
+        "p_leak_uW": 5.4488,
+        "p_tot_uW": 354.12,
+        "pdp_fJ": 396.07,
+        "pdap": 101457.7,
+        "cell_count": 152,
+        "ana_bias": -123.2051,
+        "slot_cells": {
+          "S1_C5_0": "dpac_nh",
+          "S1_C6_0": "dpac_nh",
+          "S1_C7_0": "dpac_nh",
+          "S1_C7_1": "dpac_nh",
+          "S1_C8_0": "dpac_nh",
+          "S2_C3": "dpac_nh",
+          "S2_C4": "dpac_nh",
+          "S2_C5": "dpac_nh",
+          "S2_C6": "dpac_nh",
+          "S2_C7": "dpac_nh",
+          "S2_C8": "dpac_nh"
+        },
+        "slot_perms": {
+          "S1_C5_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C6_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_1": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C8_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C3": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C4": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C5": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C6": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C7": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C8": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "All-DPAC-PH": {
+        "area_um2": 267.86,
+        "delay_ns": 1.1066,
+        "p_sw_uW": 177.5,
+        "p_int_uW": 199.47,
+        "p_leak_uW": 5.6976,
+        "p_tot_uW": 382.67,
+        "pdp_fJ": 423.45,
+        "pdap": 113425.0,
+        "cell_count": 163,
+        "ana_bias": 94.625,
+        "slot_cells": {
+          "S1_C5_0": "dpac_ph",
+          "S1_C6_0": "dpac_ph",
+          "S1_C7_0": "dpac_ph",
+          "S1_C7_1": "dpac_ph",
+          "S1_C8_0": "dpac_ph",
+          "S2_C3": "dpac_ph",
+          "S2_C4": "dpac_ph",
+          "S2_C5": "dpac_ph",
+          "S2_C6": "dpac_ph",
+          "S2_C7": "dpac_ph",
+          "S2_C8": "dpac_ph"
+        },
+        "slot_perms": {
+          "S1_C5_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C6_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_1": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C8_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C3": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C4": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C5": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C6": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C7": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C8": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "All-DPAC-NA": {
+        "area_um2": 279.57,
+        "delay_ns": 1.1336,
+        "p_sw_uW": 188.1,
+        "p_int_uW": 208.87,
+        "p_leak_uW": 6.004,
+        "p_tot_uW": 402.97,
+        "pdp_fJ": 456.81,
+        "pdap": 127709.7,
+        "cell_count": 174,
+        "ana_bias": -34.1719,
+        "slot_cells": {
+          "S1_C5_0": "dpac_na",
+          "S1_C6_0": "dpac_na",
+          "S1_C7_0": "dpac_na",
+          "S1_C7_1": "dpac_na",
+          "S1_C8_0": "dpac_na",
+          "S2_C3": "dpac_na",
+          "S2_C4": "dpac_na",
+          "S2_C5": "dpac_na",
+          "S2_C6": "dpac_na",
+          "S2_C7": "dpac_na",
+          "S2_C8": "dpac_na"
+        },
+        "slot_perms": {
+          "S1_C5_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C6_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_1": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C8_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C3": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C4": [
+            1,
+            2,
+            0,
+            3
+          ],
+          "S2_C5": [
+            0,
+            2,
+            1,
+            3
+          ],
+          "S2_C6": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "S2_C7": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C8": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "All-DPAC-PA": {
+        "area_um2": 270.79,
+        "delay_ns": 1.2071,
+        "p_sw_uW": 179.02,
+        "p_int_uW": 200.5,
+        "p_leak_uW": 5.7132,
+        "p_tot_uW": 385.23,
+        "pdp_fJ": 465.03,
+        "pdap": 125924.2,
+        "cell_count": 163,
+        "ana_bias": 16.6016,
+        "slot_cells": {
+          "S1_C5_0": "dpac_pa",
+          "S1_C6_0": "dpac_pa",
+          "S1_C7_0": "dpac_pa",
+          "S1_C7_1": "dpac_pa",
+          "S1_C8_0": "dpac_pa",
+          "S2_C3": "dpac_pa",
+          "S2_C4": "dpac_pa",
+          "S2_C5": "dpac_pa",
+          "S2_C6": "dpac_pa",
+          "S2_C7": "dpac_pa",
+          "S2_C8": "dpac_pa"
+        },
+        "slot_perms": {
+          "S1_C5_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C6_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_1": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C8_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C3": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C4": [
+            1,
+            2,
+            0,
+            3
+          ],
+          "S2_C5": [
+            0,
+            2,
+            1,
+            3
+          ],
+          "S2_C6": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "S2_C7": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C8": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "DPBC-H": {
+        "area_um2": 263.61,
+        "delay_ns": 1.1066,
+        "p_sw_uW": 172.45,
+        "p_int_uW": 195.5,
+        "p_leak_uW": 5.6071,
+        "p_tot_uW": 373.56,
+        "pdp_fJ": 413.37,
+        "pdap": 108966.8,
+        "cell_count": 159,
+        "ana_bias": 0.0098,
+        "slot_cells": {
+          "S1_C5_0": "dpac_ph",
+          "S1_C6_0": "dpac_ph",
+          "S1_C7_0": "dpac_nh",
+          "S1_C7_1": "dpac_ph",
+          "S1_C8_0": "dpac_nh",
+          "S2_C3": "dpac_ph",
+          "S2_C4": "dpac_ph",
+          "S2_C5": "dpac_nh",
+          "S2_C6": "dpac_nh",
+          "S2_C7": "dpac_ph",
+          "S2_C8": "dpac_ph"
+        },
+        "slot_perms": {
+          "S1_C5_0": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "S1_C6_0": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "S1_C7_0": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "S1_C7_1": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "S1_C8_0": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "S2_C3": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C4": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C5": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C6": [
+            0,
+            2,
+            1,
+            3
+          ],
+          "S2_C7": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "S2_C8": [
+            0,
+            3,
+            1,
+            2
+          ]
+        }
+      },
+      "DPBC-M": {
+        "area_um2": 253.76,
+        "delay_ns": 1.1066,
+        "p_sw_uW": 155.34,
+        "p_int_uW": 187.19,
+        "p_leak_uW": 5.326,
+        "p_tot_uW": 347.86,
+        "pdp_fJ": 384.93,
+        "pdap": 97681.3,
+        "cell_count": 149,
+        "ana_bias": 0.0254,
+        "slot_cells": {
+          "S1_C5_0": "park_nc",
+          "S1_C6_0": "dpac_nh",
+          "S1_C7_0": "dpac_nh",
+          "S1_C7_1": "dpac_ph",
+          "S1_C8_0": "dpac_nh",
+          "S2_C3": "park_nc",
+          "S2_C4": "park_nc",
+          "S2_C5": "esposito_4g",
+          "S2_C6": "dpac_ph",
+          "S2_C7": "dpac_ph",
+          "S2_C8": "dpac_ph"
+        },
+        "slot_perms": {
+          "S1_C5_0": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "S1_C6_0": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "S1_C7_0": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "S1_C7_1": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "S1_C8_0": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "S2_C3": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C4": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C5": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C6": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C7": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "S2_C8": [
+            0,
+            3,
+            1,
+            2
+          ]
+        }
+      },
+      "DPBC-HA": {
+        "area_um2": 268.13,
+        "delay_ns": 1.1609,
+        "p_sw_uW": 176.15,
+        "p_int_uW": 198.53,
+        "p_leak_uW": 5.6651,
+        "p_tot_uW": 380.35,
+        "pdp_fJ": 441.55,
+        "pdap": 118391.1,
+        "cell_count": 161,
+        "ana_bias": -0.1055,
+        "slot_cells": {
+          "S1_C5_0": "dpac_nh",
+          "S1_C6_0": "dpac_pa",
+          "S1_C7_0": "dpac_nh",
+          "S1_C7_1": "dpac_pa",
+          "S1_C8_0": "dpac_pa",
+          "S2_C3": "dpac_pa",
+          "S2_C4": "dpac_pa",
+          "S2_C5": "dpac_pa",
+          "S2_C6": "dpac_pa",
+          "S2_C7": "dpac_pa",
+          "S2_C8": "dpac_pa"
+        },
+        "slot_perms": {
+          "S1_C5_0": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "S1_C6_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_0": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "S1_C7_1": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C8_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C3": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C4": [
+            1,
+            2,
+            0,
+            3
+          ],
+          "S2_C5": [
+            0,
+            2,
+            1,
+            3
+          ],
+          "S2_C6": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "S2_C7": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C8": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "DPBC-A": {
+        "area_um2": 273.18,
+        "delay_ns": 1.2071,
+        "p_sw_uW": 181.69,
+        "p_int_uW": 202.89,
+        "p_leak_uW": 5.7925,
+        "p_tot_uW": 390.38,
+        "pdp_fJ": 471.24,
+        "pdap": 128734.8,
+        "cell_count": 166,
+        "ana_bias": 0.0625,
+        "slot_cells": {
+          "S1_C5_0": "dpac_pa",
+          "S1_C6_0": "dpac_pa",
+          "S1_C7_0": "dpac_na",
+          "S1_C7_1": "dpac_pa",
+          "S1_C8_0": "dpac_pa",
+          "S2_C3": "dpac_pa",
+          "S2_C4": "dpac_pa",
+          "S2_C5": "dpac_pa",
+          "S2_C6": "dpac_na",
+          "S2_C7": "dpac_pa",
+          "S2_C8": "dpac_na"
+        },
+        "slot_perms": {
+          "S1_C5_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C6_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_1": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C8_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C3": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C4": [
+            1,
+            2,
+            0,
+            3
+          ],
+          "S2_C5": [
+            0,
+            2,
+            1,
+            3
+          ],
+          "S2_C6": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "S2_C7": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C8": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      }
+    },
+    "signed": {
+      "Exact-Dadda": {
+        "area_um2": 296.86,
+        "delay_ns": 1.3021,
+        "p_sw_uW": 163.06,
+        "p_int_uW": 226.38,
+        "p_leak_uW": 5.6957,
+        "p_tot_uW": 395.14,
+        "pdp_fJ": 514.52,
+        "pdap": 152739.5,
+        "cell_count": 121,
+        "ana_bias": 0.0,
+        "slot_cells": {},
+        "slot_perms": {}
+      },
+      "Momeni-D2": {
+        "area_um2": 283.56,
+        "delay_ns": 1.1066,
+        "p_sw_uW": 152.02,
+        "p_int_uW": 231.8,
+        "p_leak_uW": 5.8408,
+        "p_tot_uW": 389.66,
+        "pdp_fJ": 431.19,
+        "pdap": 122265.8,
+        "cell_count": 165,
+        "ana_bias": -80.6484,
+        "slot_cells": {
+          "S1_C5_0": "momeni_d2",
+          "S1_C6_0": "momeni_d2",
+          "S1_C7_0": "momeni_d2",
+          "S1_C7_1": "momeni_d2",
+          "S1_C8_0": "momeni_d2",
+          "S2_C3": "momeni_d2",
+          "S2_C4": "momeni_d2",
+          "S2_C5": "momeni_d2",
+          "S2_C6": "momeni_d2",
+          "S2_C7": "momeni_d2",
+          "S2_C8": "momeni_d2"
+        },
+        "slot_perms": {
+          "S1_C5_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C6_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_1": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C8_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C3": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C4": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C5": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C6": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C7": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C8": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "VK17": {
+        "area_um2": 298.19,
+        "delay_ns": 1.1064,
+        "p_sw_uW": 151.43,
+        "p_int_uW": 222.02,
+        "p_leak_uW": 6.1554,
+        "p_tot_uW": 379.61,
+        "pdp_fJ": 420.0,
+        "pdap": 125239.5,
+        "cell_count": 176,
+        "ana_bias": -227.3086,
+        "slot_cells": {
+          "S1_C5_0": "vk17",
+          "S1_C6_0": "vk17",
+          "S1_C7_0": "vk17",
+          "S1_C7_1": "vk17",
+          "S1_C8_0": "vk17",
+          "S2_C3": "vk17",
+          "S2_C4": "vk17",
+          "S2_C5": "vk17",
+          "S2_C6": "vk17",
+          "S2_C7": "vk17",
+          "S2_C8": "vk17"
+        },
+        "slot_perms": {
+          "S1_C5_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C6_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_1": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C8_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C3": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C4": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C5": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C6": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C7": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C8": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "Esposito-4G": {
+        "area_um2": 236.74,
+        "delay_ns": 1.1066,
+        "p_sw_uW": 143.01,
+        "p_int_uW": 183.95,
+        "p_leak_uW": 4.9053,
+        "p_tot_uW": 331.86,
+        "pdp_fJ": 367.23,
+        "pdap": 86937.1,
+        "cell_count": 143,
+        "ana_bias": 12.6133,
+        "slot_cells": {
+          "S1_C5_0": "esposito_4g",
+          "S1_C6_0": "esposito_4g",
+          "S1_C7_0": "esposito_4g",
+          "S1_C7_1": "esposito_4g",
+          "S1_C8_0": "esposito_4g",
+          "S2_C3": "esposito_4g",
+          "S2_C4": "esposito_4g",
+          "S2_C5": "esposito_4g",
+          "S2_C6": "esposito_4g",
+          "S2_C7": "esposito_4g",
+          "S2_C8": "esposito_4g"
+        },
+        "slot_perms": {
+          "S1_C5_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C6_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_1": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C8_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C3": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C4": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C5": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C6": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C7": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C8": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "Yang1": {
+        "area_um2": 336.22,
+        "delay_ns": 1.1521,
+        "p_sw_uW": 178.88,
+        "p_int_uW": 261.17,
+        "p_leak_uW": 7.0597,
+        "p_tot_uW": 447.1,
+        "pdp_fJ": 515.13,
+        "pdap": 173198.2,
+        "cell_count": 209,
+        "ana_bias": -23.0703,
+        "slot_cells": {
+          "S1_C5_0": "yang1",
+          "S1_C6_0": "yang1",
+          "S1_C7_0": "yang1",
+          "S1_C7_1": "yang1",
+          "S1_C8_0": "yang1",
+          "S2_C3": "yang1",
+          "S2_C4": "yang1",
+          "S2_C5": "yang1",
+          "S2_C6": "yang1",
+          "S2_C7": "yang1",
+          "S2_C8": "yang1"
+        },
+        "slot_perms": {
+          "S1_C5_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C6_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_1": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C8_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C3": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C4": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C5": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C6": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C7": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C8": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "Sabetzadeh19": {
+        "area_um2": 254.3,
+        "delay_ns": 1.1066,
+        "p_sw_uW": 136.01,
+        "p_int_uW": 182.67,
+        "p_leak_uW": 5.0803,
+        "p_tot_uW": 323.76,
+        "pdp_fJ": 358.26,
+        "pdap": 91104.0,
+        "cell_count": 165,
+        "ana_bias": 227.0,
+        "slot_cells": {
+          "S1_C5_0": "sabetzadeh19",
+          "S1_C6_0": "sabetzadeh19",
+          "S1_C7_0": "sabetzadeh19",
+          "S1_C7_1": "sabetzadeh19",
+          "S1_C8_0": "sabetzadeh19",
+          "S2_C3": "sabetzadeh19",
+          "S2_C4": "sabetzadeh19",
+          "S2_C5": "sabetzadeh19",
+          "S2_C6": "sabetzadeh19",
+          "S2_C7": "sabetzadeh19",
+          "S2_C8": "sabetzadeh19"
+        },
+        "slot_perms": {
+          "S1_C5_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C6_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_1": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C8_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C3": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C4": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C5": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C6": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C7": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C8": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "Park-NC": {
+        "area_um2": 239.67,
+        "delay_ns": 1.1066,
+        "p_sw_uW": 133.44,
+        "p_int_uW": 179.81,
+        "p_leak_uW": 4.8251,
+        "p_tot_uW": 318.08,
+        "pdp_fJ": 351.97,
+        "pdap": 84355.9,
+        "cell_count": 132,
+        "ana_bias": -14.7168,
+        "slot_cells": {
+          "S1_C5_0": "park_nc",
+          "S1_C6_0": "park_nc",
+          "S1_C7_0": "park_nc",
+          "S1_C7_1": "park_nc",
+          "S1_C8_0": "park_nc",
+          "S2_C3": "park_nc",
+          "S2_C4": "park_nc",
+          "S2_C5": "park_nc",
+          "S2_C6": "park_nc",
+          "S2_C7": "park_nc",
+          "S2_C8": "park_nc"
+        },
+        "slot_perms": {
+          "S1_C5_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C6_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_1": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C8_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C3": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C4": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C5": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C6": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C7": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C8": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "Park-PC": {
+        "area_um2": 280.63,
+        "delay_ns": 1.1066,
+        "p_sw_uW": 147.85,
+        "p_int_uW": 204.04,
+        "p_leak_uW": 5.7652,
+        "p_tot_uW": 357.65,
+        "pdp_fJ": 395.77,
+        "pdap": 111064.2,
+        "cell_count": 176,
+        "ana_bias": 131.7617,
+        "slot_cells": {
+          "S1_C5_0": "park_pc",
+          "S1_C6_0": "park_pc",
+          "S1_C7_0": "park_pc",
+          "S1_C7_1": "park_pc",
+          "S1_C8_0": "park_pc",
+          "S2_C3": "park_pc",
+          "S2_C4": "park_pc",
+          "S2_C5": "park_pc",
+          "S2_C6": "park_pc",
+          "S2_C7": "park_pc",
+          "S2_C8": "park_pc"
+        },
+        "slot_perms": {
+          "S1_C5_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C6_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_1": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C8_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C3": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C4": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C5": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C6": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C7": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C8": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "Park-Dual-PP": {
+        "area_um2": 250.84,
+        "delay_ns": 1.1066,
+        "p_sw_uW": 137.35,
+        "p_int_uW": 186.23,
+        "p_leak_uW": 5.0815,
+        "p_tot_uW": 328.66,
+        "pdp_fJ": 363.69,
+        "pdap": 91226.1,
+        "cell_count": 144,
+        "ana_bias": 0.3867,
+        "slot_cells": {
+          "S1_C5_0": "park_pc",
+          "S1_C6_0": "park_pc",
+          "S1_C7_0": "park_nc",
+          "S1_C7_1": "park_pc",
+          "S1_C8_0": "park_nc",
+          "S2_C3": "park_nc",
+          "S2_C4": "park_nc",
+          "S2_C5": "park_nc",
+          "S2_C6": "park_nc",
+          "S2_C7": "park_nc",
+          "S2_C8": "park_nc"
+        },
+        "slot_perms": {
+          "S1_C5_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C6_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_0": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "S1_C7_1": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C8_0": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "S2_C3": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C4": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C5": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C6": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C7": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C8": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "MinAC-37": {
+        "area_um2": 239.67,
+        "delay_ns": 1.1066,
+        "p_sw_uW": 152.54,
+        "p_int_uW": 189.83,
+        "p_leak_uW": 5.0204,
+        "p_tot_uW": 347.38,
+        "pdp_fJ": 384.4,
+        "pdap": 92128.5,
+        "cell_count": 143,
+        "ana_bias": -269.3359,
+        "slot_cells": {
+          "S1_C5_0": "minac37",
+          "S1_C6_0": "minac37",
+          "S1_C7_0": "minac37",
+          "S1_C7_1": "minac37",
+          "S1_C8_0": "minac37",
+          "S2_C3": "minac37",
+          "S2_C4": "minac37",
+          "S2_C5": "minac37",
+          "S2_C6": "minac37",
+          "S2_C7": "minac37",
+          "S2_C8": "minac37"
+        },
+        "slot_perms": {
+          "S1_C5_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C6_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_1": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C8_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C3": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C4": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C5": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C6": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C7": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C8": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "MinAC-1": {
+        "area_um2": 268.93,
+        "delay_ns": 1.1186,
+        "p_sw_uW": 187.17,
+        "p_int_uW": 206.48,
+        "p_leak_uW": 5.6717,
+        "p_tot_uW": 399.32,
+        "pdp_fJ": 446.69,
+        "pdap": 120125.9,
+        "cell_count": 154,
+        "ana_bias": -23.0703,
+        "slot_cells": {
+          "S1_C5_0": "minac1",
+          "S1_C6_0": "minac1",
+          "S1_C7_0": "minac1",
+          "S1_C7_1": "minac1",
+          "S1_C8_0": "minac1",
+          "S2_C3": "minac1",
+          "S2_C4": "minac1",
+          "S2_C5": "minac1",
+          "S2_C6": "minac1",
+          "S2_C7": "minac1",
+          "S2_C8": "minac1"
+        },
+        "slot_perms": {
+          "S1_C5_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C6_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_1": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C8_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C3": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C4": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C5": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C6": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C7": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C8": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "MinAC-10": {
+        "area_um2": 263.07,
+        "delay_ns": 1.264,
+        "p_sw_uW": 181.83,
+        "p_int_uW": 208.9,
+        "p_leak_uW": 5.4627,
+        "p_tot_uW": 396.19,
+        "pdp_fJ": 500.8,
+        "pdap": 131748.1,
+        "cell_count": 154,
+        "ana_bias": 35.7656,
+        "slot_cells": {
+          "S1_C5_0": "minac10",
+          "S1_C6_0": "minac10",
+          "S1_C7_0": "minac10",
+          "S1_C7_1": "minac10",
+          "S1_C8_0": "minac10",
+          "S2_C3": "minac10",
+          "S2_C4": "minac10",
+          "S2_C5": "minac10",
+          "S2_C6": "minac10",
+          "S2_C7": "minac10",
+          "S2_C8": "minac10"
+        },
+        "slot_perms": {
+          "S1_C5_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C6_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_1": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C8_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C3": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C4": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C5": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C6": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C7": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C8": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "MinAC-10-OptPin": {
+        "area_um2": 263.07,
+        "delay_ns": 1.2658,
+        "p_sw_uW": 183.15,
+        "p_int_uW": 209.74,
+        "p_leak_uW": 5.4627,
+        "p_tot_uW": 398.36,
+        "pdp_fJ": 504.23,
+        "pdap": 132649.9,
+        "cell_count": 154,
+        "ana_bias": -1.4023,
+        "slot_cells": {
+          "S1_C5_0": "minac10",
+          "S1_C6_0": "minac10",
+          "S1_C7_0": "minac10",
+          "S1_C7_1": "minac10",
+          "S1_C8_0": "minac10",
+          "S2_C3": "minac10",
+          "S2_C4": "minac10",
+          "S2_C5": "minac10",
+          "S2_C6": "minac10",
+          "S2_C7": "minac10",
+          "S2_C8": "minac10"
+        },
+        "slot_perms": {
+          "S1_C5_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C6_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_0": [
+            1,
+            2,
+            0,
+            3
+          ],
+          "S1_C7_1": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C8_0": [
+            1,
+            2,
+            0,
+            3
+          ],
+          "S2_C3": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C4": [
+            1,
+            2,
+            0,
+            3
+          ],
+          "S2_C5": [
+            0,
+            2,
+            1,
+            3
+          ],
+          "S2_C6": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "S2_C7": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C8": [
+            0,
+            3,
+            1,
+            2
+          ]
+        }
+      },
+      "Sadeghi24": {
+        "area_um2": 230.89,
+        "delay_ns": 1.1066,
+        "p_sw_uW": 130.12,
+        "p_int_uW": 165.18,
+        "p_leak_uW": 4.555,
+        "p_tot_uW": 299.85,
+        "pdp_fJ": 331.81,
+        "pdap": 76610.5,
+        "cell_count": 143,
+        "ana_bias": 222.875,
+        "slot_cells": {
+          "S1_C5_0": "sadeghi24",
+          "S1_C6_0": "sadeghi24",
+          "S1_C7_0": "sadeghi24",
+          "S1_C7_1": "sadeghi24",
+          "S1_C8_0": "sadeghi24",
+          "S2_C3": "sadeghi24",
+          "S2_C4": "sadeghi24",
+          "S2_C5": "sadeghi24",
+          "S2_C6": "sadeghi24",
+          "S2_C7": "sadeghi24",
+          "S2_C8": "sadeghi24"
+        },
+        "slot_perms": {
+          "S1_C5_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C6_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_1": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C8_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C3": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C4": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C5": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C6": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C7": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C8": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "All-DPAC-NH": {
+        "area_um2": 257.22,
+        "delay_ns": 1.1185,
+        "p_sw_uW": 172.12,
+        "p_int_uW": 199.8,
+        "p_leak_uW": 5.4315,
+        "p_tot_uW": 377.35,
+        "pdp_fJ": 422.06,
+        "pdap": 108562.2,
+        "cell_count": 154,
+        "ana_bias": -171.9434,
+        "slot_cells": {
+          "S1_C5_0": "dpac_nh",
+          "S1_C6_0": "dpac_nh",
+          "S1_C7_0": "dpac_nh",
+          "S1_C7_1": "dpac_nh",
+          "S1_C8_0": "dpac_nh",
+          "S2_C3": "dpac_nh",
+          "S2_C4": "dpac_nh",
+          "S2_C5": "dpac_nh",
+          "S2_C6": "dpac_nh",
+          "S2_C7": "dpac_nh",
+          "S2_C8": "dpac_nh"
+        },
+        "slot_perms": {
+          "S1_C5_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C6_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_1": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C8_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C3": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C4": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C5": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C6": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C7": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C8": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "All-DPAC-PH": {
+        "area_um2": 268.93,
+        "delay_ns": 1.1066,
+        "p_sw_uW": 186.75,
+        "p_int_uW": 210.94,
+        "p_leak_uW": 5.6803,
+        "p_tot_uW": 403.36,
+        "pdp_fJ": 446.35,
+        "pdap": 120035.4,
+        "cell_count": 165,
+        "ana_bias": 117.1328,
+        "slot_cells": {
+          "S1_C5_0": "dpac_ph",
+          "S1_C6_0": "dpac_ph",
+          "S1_C7_0": "dpac_ph",
+          "S1_C7_1": "dpac_ph",
+          "S1_C8_0": "dpac_ph",
+          "S2_C3": "dpac_ph",
+          "S2_C4": "dpac_ph",
+          "S2_C5": "dpac_ph",
+          "S2_C6": "dpac_ph",
+          "S2_C7": "dpac_ph",
+          "S2_C8": "dpac_ph"
+        },
+        "slot_perms": {
+          "S1_C5_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C6_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_1": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C8_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C3": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C4": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C5": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C6": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C7": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C8": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "All-DPAC-NA": {
+        "area_um2": 280.63,
+        "delay_ns": 1.1336,
+        "p_sw_uW": 200.48,
+        "p_int_uW": 222.12,
+        "p_leak_uW": 5.9867,
+        "p_tot_uW": 428.59,
+        "pdp_fJ": 485.85,
+        "pdap": 136344.4,
+        "cell_count": 176,
+        "ana_bias": -45.5781,
+        "slot_cells": {
+          "S1_C5_0": "dpac_na",
+          "S1_C6_0": "dpac_na",
+          "S1_C7_0": "dpac_na",
+          "S1_C7_1": "dpac_na",
+          "S1_C8_0": "dpac_na",
+          "S2_C3": "dpac_na",
+          "S2_C4": "dpac_na",
+          "S2_C5": "dpac_na",
+          "S2_C6": "dpac_na",
+          "S2_C7": "dpac_na",
+          "S2_C8": "dpac_na"
+        },
+        "slot_perms": {
+          "S1_C5_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C6_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_0": [
+            1,
+            2,
+            0,
+            3
+          ],
+          "S1_C7_1": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C8_0": [
+            1,
+            2,
+            0,
+            3
+          ],
+          "S2_C3": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C4": [
+            1,
+            2,
+            0,
+            3
+          ],
+          "S2_C5": [
+            0,
+            2,
+            1,
+            3
+          ],
+          "S2_C6": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "S2_C7": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C8": [
+            0,
+            3,
+            1,
+            2
+          ]
+        }
+      },
+      "All-DPAC-PA": {
+        "area_um2": 271.85,
+        "delay_ns": 1.2071,
+        "p_sw_uW": 192.19,
+        "p_int_uW": 214.22,
+        "p_leak_uW": 5.6959,
+        "p_tot_uW": 412.11,
+        "pdp_fJ": 497.47,
+        "pdap": 135239.3,
+        "cell_count": 165,
+        "ana_bias": -1.4023,
+        "slot_cells": {
+          "S1_C5_0": "dpac_pa",
+          "S1_C6_0": "dpac_pa",
+          "S1_C7_0": "dpac_pa",
+          "S1_C7_1": "dpac_pa",
+          "S1_C8_0": "dpac_pa",
+          "S2_C3": "dpac_pa",
+          "S2_C4": "dpac_pa",
+          "S2_C5": "dpac_pa",
+          "S2_C6": "dpac_pa",
+          "S2_C7": "dpac_pa",
+          "S2_C8": "dpac_pa"
+        },
+        "slot_perms": {
+          "S1_C5_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C6_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_0": [
+            1,
+            2,
+            0,
+            3
+          ],
+          "S1_C7_1": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C8_0": [
+            1,
+            2,
+            0,
+            3
+          ],
+          "S2_C3": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C4": [
+            1,
+            2,
+            0,
+            3
+          ],
+          "S2_C5": [
+            0,
+            2,
+            1,
+            3
+          ],
+          "S2_C6": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "S2_C7": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C8": [
+            0,
+            3,
+            1,
+            2
+          ]
+        }
+      },
+      "DPBC-H": {
+        "area_um2": 265.73,
+        "delay_ns": 1.1066,
+        "p_sw_uW": 183.81,
+        "p_int_uW": 208.59,
+        "p_leak_uW": 5.6124,
+        "p_tot_uW": 398.02,
+        "pdp_fJ": 440.43,
+        "pdap": 117038.5,
+        "cell_count": 162,
+        "ana_bias": -0.4824,
+        "slot_cells": {
+          "S1_C5_0": "dpac_ph",
+          "S1_C6_0": "dpac_ph",
+          "S1_C7_0": "dpac_nh",
+          "S1_C7_1": "dpac_ph",
+          "S1_C8_0": "dpac_ph",
+          "S2_C3": "dpac_ph",
+          "S2_C4": "dpac_nh",
+          "S2_C5": "dpac_ph",
+          "S2_C6": "dpac_ph",
+          "S2_C7": "dpac_ph",
+          "S2_C8": "dpac_nh"
+        },
+        "slot_perms": {
+          "S1_C5_0": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "S1_C6_0": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "S1_C7_0": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "S1_C7_1": [
+            3,
+            2,
+            0,
+            1
+          ],
+          "S1_C8_0": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "S2_C3": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C4": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C5": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C6": [
+            0,
+            2,
+            1,
+            3
+          ],
+          "S2_C7": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "S2_C8": [
+            0,
+            2,
+            1,
+            3
+          ]
+        }
+      },
+      "DPBC-M": {
+        "area_um2": 255.63,
+        "delay_ns": 1.1066,
+        "p_sw_uW": 168.24,
+        "p_int_uW": 201.01,
+        "p_leak_uW": 5.3387,
+        "p_tot_uW": 374.58,
+        "pdp_fJ": 414.5,
+        "pdap": 105957.3,
+        "cell_count": 153,
+        "ana_bias": 0.1191,
+        "slot_cells": {
+          "S1_C5_0": "park_nc",
+          "S1_C6_0": "dpac_ph",
+          "S1_C7_0": "dpac_nh",
+          "S1_C7_1": "dpac_ph",
+          "S1_C8_0": "dpac_ph",
+          "S2_C3": "park_nc",
+          "S2_C4": "esposito_4g",
+          "S2_C5": "esposito_4g",
+          "S2_C6": "dpac_ph",
+          "S2_C7": "dpac_ph",
+          "S2_C8": "dpac_nh"
+        },
+        "slot_perms": {
+          "S1_C5_0": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "S1_C6_0": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "S1_C7_0": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "S1_C7_1": [
+            3,
+            2,
+            0,
+            1
+          ],
+          "S1_C8_0": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "S2_C3": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C4": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C5": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C6": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C7": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "S2_C8": [
+            0,
+            2,
+            1,
+            3
+          ]
+        }
+      },
+      "DPBC-HA": {
+        "area_um2": 270.52,
+        "delay_ns": 1.2071,
+        "p_sw_uW": 190.37,
+        "p_int_uW": 212.9,
+        "p_leak_uW": 5.6719,
+        "p_tot_uW": 408.95,
+        "pdp_fJ": 493.65,
+        "pdap": 133544.3,
+        "cell_count": 164,
+        "ana_bias": -17.3477,
+        "slot_cells": {
+          "S1_C5_0": "dpac_pa",
+          "S1_C6_0": "dpac_pa",
+          "S1_C7_0": "dpac_nh",
+          "S1_C7_1": "dpac_pa",
+          "S1_C8_0": "dpac_pa",
+          "S2_C3": "dpac_pa",
+          "S2_C4": "dpac_pa",
+          "S2_C5": "dpac_pa",
+          "S2_C6": "dpac_pa",
+          "S2_C7": "dpac_pa",
+          "S2_C8": "dpac_pa"
+        },
+        "slot_perms": {
+          "S1_C5_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C6_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_0": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "S1_C7_1": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C8_0": [
+            1,
+            2,
+            0,
+            3
+          ],
+          "S2_C3": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C4": [
+            1,
+            2,
+            0,
+            3
+          ],
+          "S2_C5": [
+            0,
+            2,
+            1,
+            3
+          ],
+          "S2_C6": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "S2_C7": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C8": [
+            0,
+            3,
+            1,
+            2
+          ]
+        }
+      },
+      "DPBC-A": {
+        "area_um2": 272.65,
+        "delay_ns": 1.2071,
+        "p_sw_uW": 192.73,
+        "p_int_uW": 214.81,
+        "p_leak_uW": 5.7223,
+        "p_tot_uW": 413.26,
+        "pdp_fJ": 498.86,
+        "pdap": 136015.2,
+        "cell_count": 166,
+        "ana_bias": -3.9297,
+        "slot_cells": {
+          "S1_C5_0": "dpac_pa",
+          "S1_C6_0": "dpac_pa",
+          "S1_C7_0": "dpac_na",
+          "S1_C7_1": "dpac_pa",
+          "S1_C8_0": "dpac_pa",
+          "S2_C3": "dpac_pa",
+          "S2_C4": "dpac_pa",
+          "S2_C5": "dpac_pa",
+          "S2_C6": "dpac_pa",
+          "S2_C7": "dpac_pa",
+          "S2_C8": "dpac_pa"
+        },
+        "slot_perms": {
+          "S1_C5_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C6_0": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C7_0": [
+            1,
+            2,
+            0,
+            3
+          ],
+          "S1_C7_1": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S1_C8_0": [
+            1,
+            2,
+            0,
+            3
+          ],
+          "S2_C3": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C4": [
+            1,
+            2,
+            0,
+            3
+          ],
+          "S2_C5": [
+            0,
+            2,
+            1,
+            3
+          ],
+          "S2_C6": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "S2_C7": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "S2_C8": [
+            0,
+            3,
+            1,
+            2
+          ]
+        }
+      }
+    }
+  },
+  "mult16x16": {
+    "unsigned": {
+      "Exact-Dadda": {
+        "area_um2": 1314.57,
+        "delay_ns": 2.0467,
+        "p_tot_uW": 1602.28,
+        "pdp_fJ": 3279.4,
+        "cell_count": 514,
+        "ana_bias": 0.0
+      },
+      "VK17": {
+        "area_um2": 1301.27,
+        "delay_ns": 1.988,
+        "p_tot_uW": 1548.8,
+        "pdp_fJ": 3079.03,
+        "cell_count": 705,
+        "ana_bias": -56173.84
+      },
+      "Esposito-4G": {
+        "area_um2": 1077.83,
+        "delay_ns": 1.9059,
+        "p_tot_uW": 1381.81,
+        "pdp_fJ": 2633.6,
+        "cell_count": 585,
+        "ana_bias": -14104.96
+      },
+      "Park-NC": {
+        "area_um2": 1088.47,
+        "delay_ns": 1.9059,
+        "p_tot_uW": 1341.12,
+        "pdp_fJ": 2556.05,
+        "cell_count": 545,
+        "ana_bias": 3263.67
+      },
+      "MinAC-37": {
+        "area_um2": 1088.47,
+        "delay_ns": 1.9676,
+        "p_tot_uW": 1429.71,
+        "pdp_fJ": 2813.14,
+        "cell_count": 585,
+        "ana_bias": -60778.33
+      },
+      "MinAC-10-OptPin": {
+        "area_um2": 1173.59,
+        "delay_ns": 2.1618,
+        "p_tot_uW": 1609.24,
+        "pdp_fJ": 3478.81,
+        "cell_count": 625,
+        "ana_bias": 5535.18
+      },
+      "All-DPAC-NH": {
+        "area_um2": 1152.31,
+        "delay_ns": 1.996,
+        "p_tot_uW": 1537.41,
+        "pdp_fJ": 3068.64,
+        "cell_count": 625,
+        "ana_bias": -46343.6
+      },
+      "All-DPAC-PH": {
+        "area_um2": 1194.87,
+        "delay_ns": 1.9692,
+        "p_tot_uW": 1639.08,
+        "pdp_fJ": 3227.71,
+        "cell_count": 665,
+        "ana_bias": 31198.7
+      },
+      "DPBC-H": {
+        "area_um2": 1175.72,
+        "delay_ns": 1.9785,
+        "p_tot_uW": 1598.42,
+        "pdp_fJ": 3162.45,
+        "cell_count": 647,
+        "ana_bias": 2939.56
+      },
+      "DPBC-M": {
+        "area_um2": 1139.54,
+        "delay_ns": 1.9059,
+        "p_tot_uW": 1508.97,
+        "pdp_fJ": 2875.96,
+        "cell_count": 615,
+        "ana_bias": 3330.74
+      },
+      "DPBC-HA": {
+        "area_um2": 1178.91,
+        "delay_ns": 1.9922,
+        "p_tot_uW": 1600.85,
+        "pdp_fJ": 3189.27,
+        "cell_count": 645,
+        "ana_bias": -499.68
+      },
+      "DPBC-A": {
+        "area_um2": 1219.08,
+        "delay_ns": 2.044,
+        "p_tot_uW": 1685.65,
+        "pdp_fJ": 3445.41,
+        "cell_count": 682,
+        "ana_bias": -520.2
+      }
+    },
+    "signed": {
+      "Exact-Dadda": {
+        "area_um2": 1308.72,
+        "delay_ns": 2.0693,
+        "p_tot_uW": 1667.83,
+        "pdp_fJ": 3451.27,
+        "cell_count": 515,
+        "ana_bias": 0.0
+      },
+      "VK17": {
+        "area_um2": 1300.74,
+        "delay_ns": 2.0106,
+        "p_tot_uW": 1616.65,
+        "pdp_fJ": 3250.46,
+        "cell_count": 708,
+        "ana_bias": -59947.94
+      },
+      "Esposito-4G": {
+        "area_um2": 1077.3,
+        "delay_ns": 1.9285,
+        "p_tot_uW": 1446.46,
+        "pdp_fJ": 2789.52,
+        "cell_count": 588,
+        "ana_bias": -15380.15
+      },
+      "Park-NC": {
+        "area_um2": 1087.94,
+        "delay_ns": 1.9285,
+        "p_tot_uW": 1405.46,
+        "pdp_fJ": 2710.45,
+        "cell_count": 548,
+        "ana_bias": 4635.23
+      },
+      "MinAC-37": {
+        "area_um2": 1087.94,
+        "delay_ns": 1.9902,
+        "p_tot_uW": 1497.92,
+        "pdp_fJ": 2981.23,
+        "cell_count": 588,
+        "ana_bias": -65282.84
+      },
+      "MinAC-10-OptPin": {
+        "area_um2": 1173.06,
+        "delay_ns": 2.1844,
+        "p_tot_uW": 1677.68,
+        "pdp_fJ": 3664.71,
+        "cell_count": 628,
+        "ana_bias": 4412.46
+      },
+      "All-DPAC-NH": {
+        "area_um2": 1151.78,
+        "delay_ns": 2.0186,
+        "p_tot_uW": 1604.72,
+        "pdp_fJ": 3239.26,
+        "cell_count": 628,
+        "ana_bias": -48958.14
+      },
+      "All-DPAC-PH": {
+        "area_um2": 1194.34,
+        "delay_ns": 1.9918,
+        "p_tot_uW": 1705.67,
+        "pdp_fJ": 3397.39,
+        "cell_count": 668,
+        "ana_bias": 32565.97
+      },
+      "DPBC-H": {
+        "area_um2": 1182.64,
+        "delay_ns": 2.0047,
+        "p_tot_uW": 1682.14,
+        "pdp_fJ": 3372.21,
+        "cell_count": 657,
+        "ana_bias": 2258.62
+      },
+      "DPBC-M": {
+        "area_um2": 1139.28,
+        "delay_ns": 1.9285,
+        "p_tot_uW": 1590.02,
+        "pdp_fJ": 3066.37,
+        "cell_count": 627,
+        "ana_bias": 3096.75
+      },
+      "DPBC-HA": {
+        "area_um2": 1191.68,
+        "delay_ns": 2.0639,
+        "p_tot_uW": 1698.11,
+        "pdp_fJ": 3504.7,
+        "cell_count": 658,
+        "ana_bias": -392.0
+      },
+      "DPBC-A": {
+        "area_um2": 1209.77,
+        "delay_ns": 2.1136,
+        "p_tot_uW": 1736.2,
+        "pdp_fJ": 3669.56,
+        "cell_count": 674,
+        "ana_bias": -736.26
+      }
+    }
+  }
+}
